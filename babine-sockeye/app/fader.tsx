@@ -2,7 +2,7 @@
 
 import { motion } from "framer-motion";
 
-export default function FadeIn() {
+export default function FadeIn({text} : {text: string}) {
   return (
     <motion.div
       initial={{ opacity: 0, y: 50 }}
@@ -10,7 +10,7 @@ export default function FadeIn() {
       viewport={{ once: true, amount: 0.3 }}
       transition={{ duration: 0.8, ease: "easeOut" }}
     >
-      Fades in when scrolled into view
+      {text}
     </motion.div>
   );
 }   

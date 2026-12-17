@@ -1,6 +1,6 @@
 'use client'
 
-import { CartesianGrid, Legend, Line, LineChart, XAxis, YAxis } from 'recharts';
+import { CartesianGrid, Legend, Line, LineChart, XAxis, YAxis, Tooltip } from 'recharts';
 
 const data = [
     { year: '1990', count: 978646 },
@@ -49,6 +49,7 @@ export default function Chart() {
       <XAxis dataKey="year" />
       <YAxis />
       <Legend />
+      <Tooltip />
     </LineChart>
   );
 }   

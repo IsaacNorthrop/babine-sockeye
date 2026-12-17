@@ -15,10 +15,13 @@ export default function Home() {
       <div className="flex justify-center">
         The Babine Watershed is region located in Northwestern British Columbia. It begins in Babine Lake, the second longest natural lake in BC. The lake drains into Babine River, which is a tributary of the larger Skeena River. The watershed is home to a large but shrinking population of Sockeye salmon.
       </div>
-      <div className="flex justify- text-9xl">2</div>
+      <div className="flex justify-cetner text-9xl">2</div>
       <div className="flex justify-center text-9xl">3</div>
-      <div className="flex justify-center">
+      <div className="grid grid-rows-2 justify-center">
         <Chart />
+        <div className="flex justify-center">
+          Total Sockeye Run through the Babine River from 1990-2025
+        </div>
       </div>
       <div className="flex justify-center text-9xl">5</div>
       <div className="flex justify-center text-9xl">6</div>
